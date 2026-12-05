@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to play · Chonkius Cat</title>
+<meta name="description" content="How to play, help and information for parents for the iPhone game Chonkius Cat.">
+<meta name="theme-color" content="#2b1640">
+<link rel="alternate" hreflang="de" href="anleitung.html">
+<link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/logo/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="kopf">
+  <div class="wrap">
+    <a class="marke" href="index-en.html"><img src="img/logo/app-icon-256.png" alt="" width="38" height="38">Chonkius Cat</a>
+    <nav class="nav" aria-label="Main navigation"><a href="anleitung-en.html#hilfe" class="mehr">Help</a><a class="sprache" href="anleitung.html" lang="de" hreflang="de"><img src="img/art/ic-globe.webp" alt="">DE<span class="sr"> – Deutsche Version</span></a></nav>
+  </div>
+</header>
+<main id="inhalt">
+
+<div class="text">
+  <span class="etikett gelb">How to play</span>
+  <h1>How to play Chonkius Cat</h1>
+  <p class="einleitung">Everything you need in five minutes. The game also explains itself on first launch.</p>
+
+  <div class="karte schritt"><div><div class="telefon mini"><img src="img/screens/en/picker.webp" alt="Cat picker" width="390" height="844" loading="lazy"></div></div><div>
+    <h2>1. Choose your cat</h2>
+    <p>On first launch you pick one of ten cats: swipe or tap, then “That's my cat!”. Every breed plays the same, it just looks different.</p></div></div>
+
+  <div class="karte schritt"><div><div class="telefon mini"><img src="img/screens/en/home.webp" alt="Home screen with cat" width="390" height="844" loading="lazy"></div></div><div>
+    <h2>2. Feed</h2>
+    <p>Tap a snack in the bar at the bottom or drag it onto your cat. Every snack fills the belly and adds weight. When the belly is full, your cat needs a break to digest. Buy new snacks in the shop with coins.</p>
+    <p>As it gains weight your cat grows through nine stages, from Smol to Chonkularity. You level up along the way and unlock snacks, rooms and outfits.</p></div></div>
+
+  <div class="karte">
+    <h2><img class="ic" src="img/art/stat-mood.webp" alt="">3. The four meters</h2>
+    <p>At the top you see how your cat is doing. Tap a meter to learn more.</p>
+    <div class="werte">
+      <div class="wert"><img src="img/art/stat-full.webp" alt=""><b>Fullness</b>How full the belly is</div>
+      <div class="wert"><img src="img/art/stat-mood.webp" alt=""><b>Mood</b>Pets and play help</div>
+      <div class="wert"><img src="img/art/stat-energy.webp" alt=""><b>Energy</b>A nap recharges</div>
+      <div class="wert"><img src="img/art/stat-clean.webp" alt=""><b>Clean</b>Bath and litter box</div>
+    </div>
+  </div>
+
+  <div class="karte">
+    <h2>4. Activities</h2>
+    <p>In the “Activities” tab you look after your cat: <b>Walkies</b>, <b>Pet</b>, <b>Nap</b>, <b>Bath</b> and <b>Litter</b>. That keeps the meters up and earns coins and XP.</p>
+  </div>
+
+  <div class="karte schritt"><div><div class="telefon mini"><img src="img/screens/en/arcade.webp" alt="Arcade" width="390" height="844" loading="lazy"></div></div><div>
+    <h2>5. Mini-games</h2>
+    <p>The arcade (in the “Activities” tab) has six mini-games. Each round costs one ticket; you get one back every 20 minutes, up to five. Your first win of the day in each game pays extra.</p>
+    <ul>
+      <li><b>Flutter Chonk</b>: tap to flap through the veggie pillars.</li>
+      <li><b>Chonk Surf</b>: hold to carve, let go to launch, hold in the air for a belly flip. Land flat!</li>
+      <li><b>Chonk Wheel</b>: a prize wheel with coins and small prizes.</li>
+      <li><b>Snack Stack</b>, <b>Paw Whack</b> and <b>Belly Bounce</b>: stack, bop, bounce.</li>
+    </ul></div></div>
+
+  <div class="karte schritt"><div><div class="telefon mini"><img src="img/screens/en/capsule.webp" alt="Capsule machine" width="390" height="844" loading="lazy"></div></div><div>
+    <h2>6. Capsules and stickers</h2>
+    <p>At the capsule machine you pull capsules with stickers for your album, sometimes a bonus accessory. One pull a day is free, and you earn more tokens by playing. The odds are shown right on the machine. Capsules are never sold for money, coins or ads.</p></div></div>
+
+  <div class="karte schritt"><div><div class="telefon mini"><img src="img/screens/en/shop.webp" alt="Shop with hats" width="390" height="844" loading="lazy"></div></div><div>
+    <h2>7. Accessories</h2>
+    <p>In the shop under “Drip” you find items for head, face and neck. Tap an item to try it on your cat first. You only ever pay with in-game coins.</p></div></div>
+
+  <div class="karte">
+    <h2><img class="ic" src="img/art/ic-sneaker.webp" alt="">8. Steps via Apple Health (optional)</h2>
+    <p>If you like, the game reads today's step count from Apple Health and turns it into digestion and coins. It only starts if you agree in the game and then allow access in Apple's dialog. Your steps stay on your iPhone. The game is fully playable without Apple Health.</p>
+  </div>
+
+  <div class="karte">
+    <h2><img class="ic" src="img/art/ic-cloud.webp" alt="">9. Save and iCloud</h2>
+    <p>Your progress is saved on your device automatically. If you switch on iCloud backup, a copy is also kept in your own iCloud so you can continue on a new iPhone. Step counts are not included.</p>
+  </div>
+
+  <div class="karte" id="eltern">
+    <h2><img class="ic" src="img/art/ic-shield.webp" alt="">For parents</h2>
+    <ul class="eltern">
+      <li><img src="img/art/ic-check-badge.webp" alt=""><span><b>No purchases:</b> there are no in-app purchases and nothing costs real money.</span></li>
+      <li><img src="img/art/ic-shield.webp" alt=""><span><b>No personalised ads:</b> there are no ads at all right now. If ads come later, they will only be non-personalised and only after the privacy policy has been updated.</span></li>
+      <li><img src="img/art/ic-paws.webp" alt=""><span><b>No account, no chat, no server:</b> the game asks for no name except your cat's and sends no data to me.</span></li>
+      <li><img src="img/art/ic-heart-green.webp" alt=""><span><b>Apple Health</b> only reads today's step count, on the device, after consent. If Apple's age signal reports an age under 13, the feature is not offered.</span></li>
+      <li><img src="img/art/ic-cloud.webp" alt=""><span><b>iCloud</b> only stores a copy of the save in your family's own iCloud storage. I have no access to it.</span></li>
+      <li><img src="img/art/ic-bell-off.webp" alt=""><span><b>Notifications</b> are scheduled on the device only: at most 2 a day, never between 10 pm and 8 am.</span></li>
+    </ul>
+    <h3 style="margin-top:18px">How to switch things off</h3>
+    <ul>
+      <li><b>Apple Health:</b> in the game under Settings › Privacy options (stored step numbers are deleted) or in the Health app under Profile › Apps › Chonkius Cat.</li>
+      <li><b>iCloud backup:</b> in the game under Settings › Privacy options.</li>
+      <li><b>Notifications:</b> in iOS Settings › Notifications › Chonkius Cat, or per type in the game under Settings.</li>
+      <li><b>Limit play time:</b> with iOS Screen Time (Settings › Screen Time).</li>
+      <li><b>Delete everything:</b> “New game” in the game's Settings or remove the app; switch off iCloud backup first so the copy is removed too.</li>
+    </ul>
+    <p>Links from the game to the web sit behind a small parental gate. Details are in the <a href="datenschutz-en.html">privacy policy</a>.</p>
+  </div>
+
+  <div class="karte creme" id="hilfe">
+    <h2><img class="ic" src="img/art/ic-question.webp" alt="">Help and contact</h2>
+    <details><summary>My steps don't show up.</summary><p>Check in the Health app under Profile › Apps › Chonkius Cat that “Steps” is allowed, then open Settings › Privacy options in the game. Steps are refreshed when the app opens and every few minutes.</p></details>
+    <details><summary>New iPhone: how do I keep my cat?</summary><p>Switch on iCloud backup in the game first and sign in with the same Apple ID on the new iPhone. On first launch the game offers to restore your save.</p></details>
+    <details><summary>Does the game cost anything?</summary><p>No. There are no purchases with real money. You earn coins, tickets and capsule tokens only by playing.</p></details>
+    <details><summary>I found a bug.</summary><p>Thank you! Tell me briefly what happened, which iPhone and iOS version you use, and a screenshot if possible. Please report security issues with the subject “Security”.</p></details>
+    <p style="margin-top:14px">Email: <a href="mailto:channoufi@outlook.de?subject=Chonkius%20Cat">channoufi@outlook.de</a><br>I usually reply within a few days.</p>
+  </div>
+</div>
+
+</main>
+<footer class="fuss"><div class="wrap"><span>© 2026 Chonkius Cat · Selim Channoufi</span><nav aria-label="Legal"><a href="index-en.html">Home</a><a href="anleitung-en.html">How to play</a><a href="anleitung-en.html#eltern">For parents</a><a href="anleitung-en.html#hilfe">Help and contact</a><a href="impressum-en.html">Legal notice</a><a href="datenschutz-en.html">Privacy policy</a><a href="anleitung.html" lang="de" hreflang="de">Deutsch</a></nav></div></footer>
+</body>
+</html>

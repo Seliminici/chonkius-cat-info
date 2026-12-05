@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz · Chonkius Cat</title>
+<meta name="description" content="Datenschutzerklärung für das iPhone-Spiel Chonkius Cat.">
+<meta name="theme-color" content="#2b1640">
+<link rel="alternate" hreflang="en" href="datenschutz-en.html">
+<link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/logo/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <div class="wrap">
+    <a class="marke" href="index.html"><img src="img/logo/app-icon-256.png" alt="" width="38" height="38">Chonkius Cat</a>
+    <nav class="nav" aria-label="Hauptnavigation"><a href="anleitung.html">Anleitung</a><a href="anleitung.html#hilfe" class="mehr">Hilfe</a><a class="sprache" href="datenschutz-en.html" lang="en" hreflang="en"><img src="img/art/ic-globe.webp" alt="">EN<span class="sr"> – English version</span></a></nav>
+  </div>
+</header>
+<main id="inhalt">
+
+<div class="text">
+  <h1>Datenschutz&shy;erklärung</h1>
+  <p class="einleitung">Chonkius Cat · Stand: 5. Dezember 2026</p>
+
+  <div class="karte creme">
+    <h2>Kurz gesagt</h2>
+    <p>Chonkius Cat hat <b>kein Konto, keinen Server, keine Analyse, kein Tracking</b> und in dieser Version <b>keine Werbung</b>. Dein Spielstand bleibt auf deinem Gerät. Ich bekomme keine Daten von dir.</p>
+    <p>Freiwillig kannst du zwei Apple-Funktionen einschalten: die <b>iCloud-Sicherung</b> deines Spielstands und das Auslesen der <b>Schrittzahl aus Apple Health</b>. Beides läuft über dein eigenes Apple-Konto bzw. nur auf deinem Gerät. Im Spiel kann man nichts mit echtem Geld kaufen.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Verantwortlich</h2>
+    <address>Selim Channoufi<br>Horemansstraße 15, 80636 München, Deutschland<br>
+    E-Mail: <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a><br>Telefon: <a href="tel:+4915239607673">+49 1523 9607673</a></address>
+  </div>
+
+  <div class="karte">
+    <h2>Was die App speichert, und wo</h2>
+    <ul>
+      <li>Dein Fortschritt, der Name deiner Katze, Einstellungen, Rekorde, Sticker und Accessoires.</li>
+      <li>Das alles liegt nur im Speicher der App auf deinem Gerät, damit das Spiel funktioniert (Art. 6 Abs. 1 lit. b DSGVO; § 25 Abs. 2 Nr. 2 TDDDG). Es wird nicht an mich übertragen.</li>
+      <li>Löschen: „Neues Spiel“ unter Optionen oder die App entfernen.</li>
+    </ul>
+  </div>
+
+  <div class="karte">
+    <h2><img class="ic" src="img/art/ic-cloud.webp" alt="">iCloud-Sicherung (freiwillig)</h2>
+    <ul>
+      <li>Nur wenn du es einschaltest, legt die App eine Kopie des Spielstands im iCloud-Schlüssel-Wert-Speicher <b>deines eigenen iCloud-Kontos</b> ab, damit du auf einem anderen Gerät weiterspielen kannst.</li>
+      <li>Anbieter dieses Speichers ist Apple (in der EU: Apple Distribution International Ltd., Hollyhill Industrial Estate, Cork, Irland). Ich habe darauf keinen Zugriff.</li>
+      <li>Schrittzahlen und Schritt-Erfolge aus Apple Health sind in dieser Kopie <b>nicht</b> enthalten.</li>
+      <li>Rechtsgrundlage: deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Widerruf: jederzeit durch Abschalten unter Optionen › Datenschutz-Optionen.</li>
+      <li>Was Apple verarbeitet, regelt Apples Datenschutzerklärung: apple.com/de/legal/privacy.</li>
+    </ul>
+  </div>
+
+  <div class="karte">
+    <h2><img class="ic" src="img/art/ic-sneaker.webp" alt="">Apple Health: Schrittzahl (freiwillig)</h2>
+    <ul>
+      <li>Nur mit deiner <b>ausdrücklichen Einwilligung</b> liest die App die <b>Schrittzahl des heutigen Tages</b> aus Apple Health und wandelt sie im Spiel in Verdauung und Münzen um. Sie startet erst, wenn du im Spiel zustimmst und danach im Apple-Dialog den Zugriff erlaubst.</li>
+      <li>Schrittzahlen können Gesundheitsdaten sein. Rechtsgrundlage ist deine ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO).</li>
+      <li>Die App schreibt nichts in Apple Health, speichert Schrittzahlen nur im lokalen Spielstand auf diesem Gerät, gibt nichts weiter, auch nicht in die iCloud, und nutzt nichts für Werbung.</li>
+      <li>Wenn du unter 16 bist, frag bitte vorher ein Elternteil. Meldet Apples Altersangabe ein Alter unter 13, wird Apple Health nicht angeboten.</li>
+      <li>Widerruf: jederzeit unter Optionen › Datenschutz-Optionen (die gespeicherten Schrittzahlen werden dabei gelöscht) und in der Health-App unter Profil › Apps › Chonkius Cat. Ohne Apple Health ist das Spiel voll spielbar.</li>
+    </ul>
+  </div>
+
+  <div class="karte">
+    <h2>Mitteilungen</h2>
+    <p>Erinnerungen werden nur auf deinem Gerät geplant: höchstens 2 am Tag, nie zwischen 22 und 8 Uhr. Es gibt keinen Push-Server und keine Werbe-Mitteilungen. Abschalten in den iOS-Einstellungen oder je Art im Spiel unter Optionen.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Altersangabe von Apple</h2>
+    <p>Wo Gesetze es verlangen (derzeit einzelne US-Bundesstaaten), fragt die App über Apples Schnittstelle „Declared Age Range“ nur eine <b>Altersspanne</b> ab (z. B. „13–15“), nie ein Geburtsdatum. Behalten wird nur die Alterskategorie, nur auf dem Gerät, nur für den aktuellen Tag und nur, um altersgerechte Einstellungen zu wählen. Sie wird nicht weitergegeben.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Werbung und Käufe</h2>
+    <p>Diese Version zeigt <b>keine Werbung</b> und bindet keinen Werbe- oder Analysedienst ein. Es gibt <b>keine In-App-Käufe</b>.</p>
+  </div>
+
+  <div class="karte zukunft">
+    <span class="etikett gelb">Geplante Änderung, noch nicht aktiv</span>
+    <p>Möglicherweise kommen später freiwillige Werbevideos hinzu (zum Beispiel über Google AdMob). Dann gilt: ausschließlich <b>nicht personalisierte Werbung</b>, keine Tracking-Abfrage, keine Werbe-Kennung des Geräts, kindgerechte Einstellungen für alle. <b>Bevor</b> Werbung aktiviert wird, aktualisiere ich diese Erklärung mit Anbieter, Daten, Rechtsgrundlagen und, wo nötig, einer Einwilligung, und kündige das mit einem App-Update an.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Apple und der App Store</h2>
+    <p>Die App kommt aus dem App Store bzw. während der Beta über TestFlight. Was Apple beim Herunterladen verarbeitet, regelt Apples eigene Datenschutzerklärung. Hast du in iOS unter „Datenschutz &amp; Sicherheit › Analyse &amp; Verbesserungen“ das Teilen mit App-Entwicklern erlaubt, kann Apple mir anonyme Absturzberichte zeigen. Daraus lässt sich nicht erkennen, wer du bist.</p>
+    <p>Links aus dem Spiel ins Internet (zum Beispiel zu dieser Seite) öffnen sich erst nach einer Elternabfrage. Die Rechtstexte sind in der App auch ohne Internet lesbar.</p>
+  </div>
+
+  <div class="karte" id="kinder">
+    <h2><img class="ic" src="img/art/ic-shield.webp" alt="">Kinder</h2>
+    <p>Chonkius Cat erhebt von niemandem personenbezogene Daten, <b>auch nicht von Kindern</b>, auch nicht von Kindern unter 13 Jahren. Es gibt kein Konto, keinen Chat, keine Käufe und keine personalisierte Werbung.</p>
+    <p>Für Eltern: Haben Sie Fragen oder möchten Sie, dass etwas gelöscht wird, schreiben Sie mir an <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a>. Da die App keine Daten an mich überträgt, liegen alle Daten auf dem Gerät Ihres Kindes bzw. in Ihrer iCloud und lassen sich dort löschen.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Für Nutzer in den USA</h2>
+    <p>Ich verkaufe und teile keine personenbezogenen Daten und erhebe keine Daten von Kindern unter 13 (COPPA). <i>Consumer Health Data</i> (Washington My Health My Data Act u. ä.): Die einzige gesundheitsbezogene Information ist die Schrittzahl; sie wird nur mit deiner Einwilligung auf deinem Gerät verarbeitet, nicht an mich oder Dritte übermittelt und nicht verkauft. Rechte nach diesen Gesetzen machst du über <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a> geltend. „Do Not Track“-Signale sind ohne Belang, weil nicht getrackt wird.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Diese Webseite</h2>
+    <p>Diese Seite liegt bei GitHub Pages (GitHub Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse in Server-Protokollen, um die Seite auszuliefern und sicher zu betreiben (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist unter dem EU-US Data Privacy Framework zertifiziert. Die Seite setzt keine Cookies, nutzt keine Analyse und lädt keine Schriften, Skripte oder Bilder von anderen Servern.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Kontakt per E-Mail oder Telefon</h2>
+    <p>Schreibst du mir eine E-Mail oder rufst du an, nutze ich deine Adresse bzw. Nummer und dein Anliegen nur, um zu antworten, und lösche sie, wenn die Sache erledigt ist (Art. 6 Abs. 1 lit. b bzw. f DSGVO).</p>
+  </div>
+
+  <div class="karte">
+    <h2>Überblick</h2>
+    <div class="tabelle-scroll" tabindex="0" role="region" aria-label="Überblick, seitlich scrollbar"><table class="tabelle"><thead><tr><th scope="col">Was</th><th scope="col">Zweck</th><th scope="col">Rechtsgrundlage</th><th scope="col">Empfänger</th><th scope="col">Speicherdauer</th></tr></thead><tbody><tr><td>Spielstand auf dem Gerät</td><td>das Spiel spielen und fortsetzen</td><td>Art. 6 Abs. 1 lit. b DSGVO, § 25 Abs. 2 Nr. 2 TDDDG</td><td>niemand</td><td>bis „Neues Spiel“ oder bis du die App löschst</td></tr><tr><td>iCloud-Sicherung</td><td>Spielstand auf anderen Geräten fortsetzen</td><td>Einwilligung, Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG</td><td>Apple als Anbieter deiner iCloud</td><td>bis du die Sicherung abschaltest oder die Kopie löschst</td></tr><tr><td>Schrittzahl (Apple Health)</td><td>Schritte im Spiel in Verdauung und Münzen umwandeln</td><td>ausdrückliche Einwilligung, Art. 9 Abs. 2 lit. a DSGVO</td><td>niemand; nur auf dem Gerät</td><td>bis zum Widerruf (dann gelöscht) oder bis du die App löschst</td></tr><tr><td>Mitteilungen</td><td>Erinnerungen an deine Katze</td><td>Art. 6 Abs. 1 lit. b DSGVO; die Erlaubnis erteilst du in iOS</td><td>niemand; nur auf dem Gerät geplant</td><td>bis du sie abschaltest</td></tr><tr><td>Altersangabe von Apple</td><td>altersgerechte Einstellungen, wo gesetzlich vorgeschrieben</td><td>Art. 6 Abs. 1 lit. c bzw. f DSGVO</td><td>niemand</td><td>nur die Alterskategorie, für den aktuellen Tag</td></tr><tr><td>Kontakt per E-Mail oder Telefon</td><td>deine Anfrage beantworten</td><td>Art. 6 Abs. 1 lit. b bzw. f DSGVO</td><td>mein E-Mail-Anbieter (Microsoft, Outlook) bzw. mein Telefonanbieter</td><td>bis die Sache erledigt ist, sofern keine gesetzliche Aufbewahrungspflicht besteht</td></tr><tr><td>Diese Webseite</td><td>die Seite ausliefern und sicher betreiben</td><td>berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO</td><td>GitHub Inc. (USA) als Hoster</td><td>Server-Protokolle nach den Fristen von GitHub</td></tr></tbody></table></div>
+  </div>
+
+  <div class="karte">
+    <h2>Deine Daten selbst löschen</h2>
+    <ul>
+      <li><b>App löschen</b> oder „Neues Spiel“: Spielstand, Schrittzahlen und Einstellungen sind vom Gerät entfernt.</li>
+      <li><b>iCloud-Kopie löschen:</b> vorher unter Optionen › Datenschutz-Optionen die iCloud-Sicherung abschalten.</li>
+      <li><b>Apple Health:</b> Zugriff in der Health-App unter Profil › Apps › Chonkius Cat entziehen.</li>
+    </ul>
+  </div>
+
+  <div class="karte">
+    <h2>Deine Rechte</h2>
+    <p>Du hast gegenüber mir das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15 bis 20 DSGVO) sowie das Recht, eine Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen (Art. 7 Abs. 3 DSGVO).</p>
+    <p><b>Widerspruchsrecht (Art. 21 DSGVO):</b> Wo ich Daten auf Grundlage eines berechtigten Interesses verarbeite, kannst du dem jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben. Eine E-Mail genügt.</p>
+    <p>Da die App keine Daten an mich überträgt, liegen bei mir in der Regel keine Daten über dich vor, außer du hast mir geschrieben oder mich angerufen.</p>
+    <p><b>Beschwerde:</b> Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Für mich zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, lda.bayern.de.</p>
+    <p>Kontakt: <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a></p>
+  </div>
+
+  <div class="karte">
+    <h2>Änderungen</h2>
+    <p>Kommen Funktionen wie Werbung hinzu, wird diese Erklärung vorher aktualisiert und, wo nötig, deine Einwilligung eingeholt. Die Fassung in der App und auf dieser Seite sind inhaltlich gleich.</p>
+  </div>
+  <p class="stand">Stand: 5. Dezember 2026</p>
+</div>
+
+</main>
+<footer class="fuss"><div class="wrap"><span>© 2026 Chonkius Cat · Selim Channoufi</span><nav aria-label="Rechtliches"><a href="index.html">Startseite</a><a href="anleitung.html">Anleitung</a><a href="anleitung.html#eltern">Für Eltern</a><a href="anleitung.html#hilfe">Hilfe und Kontakt</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="datenschutz-en.html" lang="en" hreflang="en">English</a></nav></div></footer>
+</body>
+</html>

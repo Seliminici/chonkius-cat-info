@@ -1,0 +1,44 @@
+# Chonkius Cat · Webseite
+
+Öffentliche Webseite zum iPhone-Spiel Chonkius Cat (GitHub Pages): Startseite mit Bildern aus dem Spiel, Anleitung mit Hilfe/Kontakt und Hinweisen für Eltern, Impressum und Datenschutzerklärung – jeweils Deutsch und Englisch.
+
+- Reines HTML/CSS, kein Build-Schritt, kein JavaScript, keine externen Server (Schriften lokal, keine Cookies, kein Tracking).
+- Seiten: `index.html` / `index-en.html`, `anleitung.html` / `anleitung-en.html` (mit `#eltern` und `#hilfe`), `impressum.html` / `impressum-en.html`, `datenschutz.html` / `datenschutz-en.html`.
+- Bilder und Grafiken stammen aus dem Spiel und sind nicht zur Weiterverwendung freigegeben.
+- Schriften: Lilita One und Nunito, SIL Open Font License 1.1 (siehe `fonts/`).
+- Die Anbieterangaben im Impressum sind 1:1 von der Worth-a-Star-Seite übernommen.
+
+## Veröffentlichen
+
+Wie bei Worth a Star wird die normale github.io-Adresse genutzt (keine eigene Domain, keine `CNAME`-Datei).
+
+1. Auf GitHub (Konto **Seliminici**) ein neues **öffentliches** Repository `chonkius-cat-info` anlegen (ohne README).
+2. Im Ordner dieser Webseite:
+   ```
+   git init -b main
+   git add .
+   git commit -m "Webseite Chonkius Cat"
+   git remote add origin https://github.com/Seliminici/chonkius-cat-info.git
+   git push -u origin main
+   ```
+3. Auf GitHub: Settings › Pages › „Deploy from a branch“ › `main` / `(root)` › Save.
+4. Nach ein bis zwei Minuten ist die Seite erreichbar unter
+   **https://seliminici.github.io/chonkius-cat-info/**
+   - Datenschutz: https://seliminici.github.io/chonkius-cat-info/datenschutz.html (EN: …/datenschutz-en.html)
+   - Impressum: https://seliminici.github.io/chonkius-cat-info/impressum.html
+   - Hilfe/Support: https://seliminici.github.io/chonkius-cat-info/anleitung.html#hilfe
+
+Diese Adressen sind bereits im Spiel (`js/app-config.js`, LEGAL_CONFIG) und in den App-Store-Notizen eingetragen. Die Seite muss **live** sein, bevor die App an externe TestFlight-Tester oder ins App Review geht.
+
+Die Datei `.nojekyll` muss mit hochgeladen werden.
+
+## Später: Werbung
+
+Es gibt absichtlich **noch keine `app-ads.txt`**, weil im Spiel keine Werbung läuft. Wird AdMob aktiviert:
+- `app-ads.txt` mit der AdMob-Zeile ins Wurzelverzeichnis legen (bei github.io-Projektseiten zusätzlich auf der Nutzerseite `seliminici.github.io/app-ads.txt` – so wie bei Worth a Star),
+- die Webseite des Entwicklers im App Store auf diese Seite setzen,
+- vorher die Datenschutzerklärung (Abschnitt „Geplante Änderung“) und den Text im Spiel aktualisieren.
+
+## Bilder austauschen
+
+Bildschirmfotos liegen in `img/screens/de/` und `img/screens/en/` (585×1266, WebP). Gleiche Dateinamen behalten, dann muss am HTML nichts geändert werden.

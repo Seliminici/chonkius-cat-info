@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Chonkius Cat</title>
+<meta name="description" content="Privacy policy for the iPhone game Chonkius Cat.">
+<meta name="theme-color" content="#2b1640">
+<link rel="alternate" hreflang="de" href="datenschutz.html">
+<link rel="icon" href="img/logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/logo/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="kopf">
+  <div class="wrap">
+    <a class="marke" href="index-en.html"><img src="img/logo/app-icon-256.png" alt="" width="38" height="38">Chonkius Cat</a>
+    <nav class="nav" aria-label="Main navigation"><a href="anleitung-en.html">How to play</a><a href="anleitung-en.html#hilfe" class="mehr">Help</a><a class="sprache" href="datenschutz.html" lang="de" hreflang="de"><img src="img/art/ic-globe.webp" alt="">DE<span class="sr"> – Deutsche Version</span></a></nav>
+  </div>
+</header>
+<main id="inhalt">
+
+<div class="text">
+  <h1>Privacy policy</h1>
+  <p class="einleitung">Chonkius Cat · Last updated: 5 December 2026</p>
+
+  <div class="karte creme">
+    <h2>In short</h2>
+    <p>Chonkius Cat has <b>no account, no server, no analytics, no tracking</b> and, in this version, <b>no ads</b>. Your save stays on your device. I receive no data from you.</p>
+    <p>You can optionally switch on two Apple features: <b>iCloud backup</b> of your save and reading your <b>step count from Apple Health</b>. Both run through your own Apple account or only on your device. Nothing in the game can be bought with real money.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Controller</h2>
+    <address>Selim Channoufi<br>Horemansstraße 15, 80636 Munich, Germany<br>
+    Email: <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a><br>Phone: <a href="tel:+4915239607673">+49 1523 9607673</a></address>
+  </div>
+
+  <div class="karte">
+    <h2>What the app stores, and where</h2>
+    <ul>
+      <li>Your progress, your cat's name, settings, records, stickers and accessories.</li>
+      <li>All of this is kept only in the app's storage on your device so the game works (GDPR Art. 6(1)(b); Section 25(2) no. 2 TDDDG). It is not transmitted to me.</li>
+      <li>Delete: “New game” in Settings or remove the app.</li>
+    </ul>
+  </div>
+
+  <div class="karte">
+    <h2><img class="ic" src="img/art/ic-cloud.webp" alt="">iCloud backup (optional)</h2>
+    <ul>
+      <li>Only if you switch it on, the app stores a copy of your save in the iCloud key-value storage of <b>your own iCloud account</b> so you can continue on another device.</li>
+      <li>Apple provides that storage (in the EU: Apple Distribution International Ltd., Hollyhill Industrial Estate, Cork, Ireland). I cannot access it.</li>
+      <li>Step counts and step achievements from Apple Health are <b>not</b> included in this copy.</li>
+      <li>Legal basis: your consent (GDPR Art. 6(1)(a), Section 25(1) TDDDG). Withdraw any time by switching it off in Settings › Privacy options.</li>
+      <li>What Apple processes is governed by Apple's privacy policy: apple.com/legal/privacy.</li>
+    </ul>
+  </div>
+
+  <div class="karte">
+    <h2><img class="ic" src="img/art/ic-sneaker.webp" alt="">Apple Health: step count (optional)</h2>
+    <ul>
+      <li>Only with your <b>explicit consent</b> does the app read <b>today's step count</b> from Apple Health and turn it into in-game digestion and coins. It only starts once you agree in the game and then allow access in Apple's dialog.</li>
+      <li>Step counts may be health data. The legal basis is your explicit consent (GDPR Art. 9(2)(a)).</li>
+      <li>The app writes nothing to Apple Health, keeps step numbers only in the local save on this device, shares nothing (not even via iCloud) and uses nothing for advertising.</li>
+      <li>If you are under 16, please ask a parent or guardian first. Where Apple's age signal reports an age under 13, Apple Health is not offered.</li>
+      <li>Withdraw any time in Settings › Privacy options (this deletes the stored step numbers) and in the Health app under Profile › Apps › Chonkius Cat. The game is fully playable without Apple Health.</li>
+    </ul>
+  </div>
+
+  <div class="karte">
+    <h2>Notifications</h2>
+    <p>Reminders are scheduled on your device only: at most 2 a day, never between 10 pm and 8 am. There is no push server and there are no marketing notifications. Turn them off in iOS Settings or per type in the game's Settings.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Age range from Apple</h2>
+    <p>Where laws require it (currently some US states), the app asks Apple's Declared Age Range service for an <b>age range</b> only (e.g. “13–15”), never a birthdate. Only the age category is kept, only on the device, only for the current day and only to choose age-appropriate settings. It is never shared.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Ads and purchases</h2>
+    <p>This version shows <b>no ads</b> and includes no advertising or analytics service. There are <b>no in-app purchases</b>.</p>
+  </div>
+
+  <div class="karte zukunft">
+    <span class="etikett gelb">Planned change, not active yet</span>
+    <p>Optional reward videos may be added later (for example via Google AdMob). If so: <b>non-personalised ads only</b>, no tracking prompt, no device advertising identifier, child-appropriate settings for everyone. <b>Before</b> ads are switched on, I will update this policy with the provider, data, legal bases and, where required, a consent step, and announce it with an app update.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Apple and the App Store</h2>
+    <p>The app comes from the App Store or, during the beta, via TestFlight. What Apple processes during download is governed by Apple's own privacy policy. If you allowed sharing with app developers in iOS under “Privacy &amp; Security › Analytics &amp; Improvements”, Apple may show me anonymous crash reports. They do not reveal who you are.</p>
+    <p>Links from the game to the web (for example to this page) open only after a parental gate. The legal texts can also be read in the app without internet.</p>
+  </div>
+
+  <div class="karte" id="kinder">
+    <h2><img class="ic" src="img/art/ic-shield.webp" alt="">Children</h2>
+    <p>Chonkius Cat collects no personal information from anyone, <b>including children</b> and children under 13. There is no account, no chat, no purchases and no personalised advertising.</p>
+    <p>For parents: if you have questions or want something deleted, email me at <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a>. Because the app sends no data to me, all data is on your child's device or in your iCloud and can be deleted there.</p>
+  </div>
+
+  <div class="karte">
+    <h2>US users</h2>
+    <p>I do not sell or share personal information and do not collect personal information from children under 13 (COPPA). <i>Consumer health data</i> (Washington My Health My Data Act and similar laws): the only health-related information is the step count, processed on your device only with your consent, never transmitted to me or third parties and never sold. To exercise your rights under these laws, email <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a>. Do Not Track signals have no effect because there is no tracking.</p>
+  </div>
+
+  <div class="karte">
+    <h2>This website</h2>
+    <p>This site is hosted on GitHub Pages (GitHub Inc., USA). When you visit, GitHub processes technically necessary data such as your IP address in server logs to deliver the site and keep it secure (GDPR Art. 6(1)(f)). GitHub is certified under the EU-US Data Privacy Framework. The site sets no cookies, uses no analytics and loads no fonts, scripts or images from other servers.</p>
+  </div>
+
+  <div class="karte">
+    <h2>Contact by email or phone</h2>
+    <p>If you email or call me, I use your address or number and your request only to reply and delete them once the matter is resolved (GDPR Art. 6(1)(b) or (f)).</p>
+  </div>
+
+  <div class="karte">
+    <h2>Overview</h2>
+    <div class="tabelle-scroll" tabindex="0" role="region" aria-label="Overview, scroll sideways"><table class="tabelle"><thead><tr><th scope="col">What</th><th scope="col">Purpose</th><th scope="col">Legal basis</th><th scope="col">Recipients</th><th scope="col">Retention</th></tr></thead><tbody><tr><td>Game save on the device</td><td>play and continue the game</td><td>GDPR Art. 6(1)(b), Section 25(2) no. 2 TDDDG</td><td>nobody</td><td>until “New game” or until you delete the app</td></tr><tr><td>iCloud backup</td><td>continue on other devices</td><td>consent, GDPR Art. 6(1)(a), Section 25(1) TDDDG</td><td>Apple as your iCloud provider</td><td>until you switch off the backup or delete the copy</td></tr><tr><td>Step count (Apple Health)</td><td>turn steps into in-game digestion and coins</td><td>explicit consent, GDPR Art. 9(2)(a)</td><td>nobody; on the device only</td><td>until you withdraw (then deleted) or delete the app</td></tr><tr><td>Notifications</td><td>reminders about your cat</td><td>GDPR Art. 6(1)(b); you grant permission in iOS</td><td>nobody; scheduled on the device</td><td>until you switch them off</td></tr><tr><td>Age range from Apple</td><td>age-appropriate settings where required by law</td><td>GDPR Art. 6(1)(c) or (f)</td><td>nobody</td><td>only the age category, for the current day</td></tr><tr><td>Contact by email or phone</td><td>answer your request</td><td>GDPR Art. 6(1)(b) or (f)</td><td>my email provider (Microsoft, Outlook) or phone provider</td><td>until the matter is resolved, unless the law requires retention</td></tr><tr><td>This website</td><td>deliver the site and keep it secure</td><td>legitimate interest, GDPR Art. 6(1)(f)</td><td>GitHub Inc. (USA) as host</td><td>server logs per GitHub's retention periods</td></tr></tbody></table></div>
+  </div>
+
+  <div class="karte">
+    <h2>Delete your data yourself</h2>
+    <ul>
+      <li><b>Delete the app</b> or use “New game”: save, step numbers and settings are removed from the device.</li>
+      <li><b>Delete the iCloud copy:</b> first switch off iCloud backup in Settings › Privacy options.</li>
+      <li><b>Apple Health:</b> revoke access in the Health app under Profile › Apps › Chonkius Cat.</li>
+    </ul>
+  </div>
+
+  <div class="karte">
+    <h2>Your rights</h2>
+    <p>You have the right of access, rectification, erasure, restriction of processing and data portability (GDPR Arts. 15 to 20), and the right to withdraw consent at any time with effect for the future (GDPR Art. 7(3)).</p>
+    <p><b>Right to object (GDPR Art. 21):</b> where I process data based on legitimate interest, you may object at any time on grounds relating to your particular situation. An email is enough.</p>
+    <p>Because the app sends no data to me, I usually hold no data about you unless you emailed or called me.</p>
+    <p><b>Complaints:</b> you may lodge a complaint with a data protection supervisory authority. The authority responsible for me is the Bavarian Data Protection Authority (BayLDA), Promenade 18, 91522 Ansbach, Germany, lda.bayern.de.</p>
+    <p>Contact: <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a></p>
+  </div>
+
+  <div class="karte">
+    <h2>Changes</h2>
+    <p>Before features such as ads are added, this policy will be updated and, where required, your consent requested. The version in the app and on this page have the same content.</p>
+  </div>
+  <p class="stand">Last updated: 5 December 2026</p>
+</div>
+
+</main>
+<footer class="fuss"><div class="wrap"><span>© 2026 Chonkius Cat · Selim Channoufi</span><nav aria-label="Legal"><a href="index-en.html">Home</a><a href="anleitung-en.html">How to play</a><a href="anleitung-en.html#eltern">For parents</a><a href="anleitung-en.html#hilfe">Help and contact</a><a href="impressum-en.html">Legal notice</a><a href="datenschutz-en.html">Privacy policy</a><a href="datenschutz.html" lang="de" hreflang="de">Deutsch</a></nav></div></footer>
+</body>
+</html>
