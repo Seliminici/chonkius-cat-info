@@ -46,4 +46,8 @@ In App Store Connect als **Marketing-/Entwickler-Website** (bzw. Support-URL, fa
 
 ## Bilder austauschen
 
-Bildschirmfotos liegen in `img/screens/de/` und `img/screens/en/` (585×1266, WebP). Gleiche Dateinamen behalten, dann muss am HTML nichts geändert werden.
+Bildschirmfotos liegen in `img/screens/de/` und `img/screens/en/` (480×1040, WebP): home, feed, picker, shop, photo, whack, flappy, pinball, cannon, knock. Gleiche Dateinamen behalten, dann muss am HTML nichts geändert werden.
+
+- Minispiel-Titelbilder: `img/art/mg-<id>.webp` (560×420, aus `assets/mg/…/cover_*.webp` des Spiels).
+- Titelbild im Hero: `img/key/keyart-720.webp` / `keyart-1200.webp` (textloses Key-Art aus dem App-Store-Material).
+- Vorschaubilder für geteilte Links (Open Graph): `img/og/og-de.jpg`, `img/og/og-en.jpg` (1200×630).
