@@ -24,7 +24,7 @@
 
 <div class="text">
   <h1>Privacy policy</h1>
-  <p class="einleitung">Chonkius Cat · Last updated: 6 December 2026</p>
+  <p class="einleitung">Chonkius Cat · Last updated: 7 December 2026</p>
 
   <div class="karte creme">
     <h2>In short</h2>
@@ -65,7 +65,7 @@
       <li>Only with your <b>explicit consent</b> does the app read <b>today's step count</b> from Apple Health and turn it into in-game digestion and coins. It only starts once you agree in the game and then allow access in Apple's dialog.</li>
       <li>Step counts may be health data. The legal basis is your explicit consent (GDPR Art. 9(2)(a)).</li>
       <li>The app writes nothing to Apple Health, keeps step numbers only in the local save on this device, shares nothing (not even via iCloud) and uses nothing for advertising (step counts never go to Google).</li>
-      <li>If you are under 16, please ask a parent or guardian first. Where Apple's age signal reports an age under 13, Apple Health is not offered.</li>
+      <li>If you are under 16, please ask a parent or guardian first. Where Apple's age signal or your answer in the game indicates an age under 13, Apple Health is not offered.</li>
       <li>Withdraw any time in Settings › Privacy options (this deletes the stored step numbers) and in the Health app under Profile › Apps › Chonkius Cat. The game is fully playable without Apple Health.</li>
       <li>In detail, including US health data laws: <a href="consumer-health-data.html">Consumer Health Data Privacy Policy</a>.</li>
     </ul>
@@ -81,9 +81,9 @@
     <p>To know whether and which ads it may show and which settings are age-appropriate, the app needs two things:</p>
     <ul>
       <li><b>Country:</b> the country of your App Store account, which iOS tells the app. The app does not determine your location (no GPS, no location lookup from your network connection).</li>
-      <li><b>Age group:</b> primarily via Apple's “Declared Age Range” interface, which only returns an age range (e.g. “13–15”), never a date of birth. If Apple provides nothing, the app asks <b>neutrally for your year of birth</b> on first launch (no pre-selected answer and no hint about what an answer changes).</li>
+      <li><b>Age group:</b> primarily via Apple's “Declared Age Range” interface, which only returns an age range (e.g. “13–15”), never a date of birth. Apple's result is cached locally on the device for up to 360 days and only requested again after that (earlier only if the availability of Apple's age signal changes or after a material change to the app). If Apple provides nothing, the app asks once <b>neutrally for your year of birth</b> on first launch (no pre-selected answer and no hint about what an answer changes).</li>
     </ul>
-    <p>Only the resulting <b>age group</b> is stored (e.g. “under 13”, “13–15”, “16+”), not the year of birth – only locally on your device, <b>not in the iCloud backup and not on any server</b>. It is not sent to me. Google does not receive it; ad requests only carry the resulting tag (e.g. “child-directed”). The age group is deleted together with the app.</p>
+    <p>Only the resulting <b>age group</b> (“under 13”, “13–15”, “16–17” or “18+”) and the year it was determined are stored, not the year of birth – only locally on your device, <b>not in the iCloud backup and not on any server</b>. It is not sent to me. Google does not receive it; ad requests only carry the resulting tag (e.g. “child-directed”). It can only be changed by starting a new game and is deleted together with the app. If both Apple's signal and your answer in the game exist and differ, the younger age group applies.</p>
     <p>Legal basis: GDPR Art. 6(1)(c) where laws require an age check, otherwise my legitimate interest in protecting children from ads and unsuitable features (GDPR Art. 6(1)(f)); for storing it on the device, Section 25(2) no. 2 TDDDG.</p>
   </div>
 
@@ -93,13 +93,13 @@
     <ul>
       <li>A <b>banner</b> at the bottom of the home screen (not in mini-games, menus or windows).</li>
       <li>Occasionally a <b>full-screen ad</b> at natural breaks, such as after a feeding round or after a mini-game result – never at launch, never in the first session before the first milestone, at most one per 5 minutes and 6 per day.</li>
-      <li><b>Optional rewarded videos</b> for fixed bonuses: stomach −40%, restock the pantry, double the coins of a mini-game round, +1 arcade ticket. They only start when you tap them. There is never anything random behind an ad (no capsules, no mystery boxes), and every bonus can also be reached without ads.</li>
+      <li><b>Optional rewarded videos</b> for fixed bonuses: stomach −40%, restock the pantry, double the coins of a mini-game round, +1 arcade ticket. They only start when you tap them. There is never anything random behind an ad (no capsules, no mystery boxes), and the game is fully playable without ads. A few fixed bonuses are, however, only available through an ad video (e.g. +1 ticket); without ads, stomach, pantry and tickets recover over time on their own, just more slowly.</li>
     </ul>
     <h3 id="who-sees-ads">Who sees which ads</h3>
     <div class="tabelle-scroll" tabindex="0" role="region" aria-label="Who sees which ads, scroll sideways"><table class="tabelle"><thead><tr><th scope="col">Country of the App Store account</th><th scope="col">Age group</th><th scope="col">Ads</th></tr></thead><tbody>
     <tr><td>EU, rest of the EEA (Iceland, Liechtenstein, Norway), Switzerland</td><td>under 16 or unknown</td><td><b>No ads.</b> Google's ad and consent components are not started; nothing is sent to Google.</td></tr>
-    <tr><td>EU, rest of the EEA, Switzerland</td><td>16+</td><td>Before the first ad, Google's consent dialog (User Messaging Platform) asks for your consent; accepting and declining are equally easy. Only with consent: exclusively <b>non-personalised</b> ads. If you decline, you get no ads.</td></tr>
-    <tr><td>USA</td><td>under 13 or unknown</td><td><b>Contextual ads in child mode:</b> every request is tagged as child-directed (COPPA), no advertising identifier (IDFA), no interest-based ads, no remarketing. Details: <a href="#coppa">Children's Privacy Notice (USA)</a>.</td></tr>
+    <tr><td>EU, rest of the EEA, Switzerland</td><td>16+</td><td>Before the first ad, Google's consent dialog (User Messaging Platform) asks for your consent; accepting and declining are equally easy. Only with consent: exclusively <b>non-personalised</b> ads. If you decline, you get no ads – even where Google would allow limited ads after a refusal: the app checks the stored consent decision and requests no ads without consent.</td></tr>
+    <tr><td>USA</td><td>under 13 or unknown</td><td><b>Contextual ads in child mode:</b> every request is tagged as child-directed (COPPA) and “under the age of consent”, no advertising identifier (IDFA), no interest-based ads, no remarketing. Details: <a href="#coppa">Children's Privacy Notice (USA)</a>.</td></tr>
     <tr><td>USA</td><td>13+</td><td><b>Non-personalised</b> ads only, no advertising identifier (IDFA).</td></tr>
     <tr><td>All other countries</td><td>as in the EU</td><td>as in the EU: under 16 or unknown no ads; 16+ only with consent and only non-personalised.</td></tr>
     </tbody></table></div>
@@ -117,7 +117,7 @@
   <div class="karte">
     <h2>Apple and the App Store</h2>
     <p>The app comes from the App Store or, during the beta, via TestFlight. What Apple processes during download is governed by Apple's own privacy policy. If you allowed sharing with app developers in iOS under “Privacy &amp; Security › Analytics &amp; Improvements”, Apple may show me anonymous crash reports. They do not reveal who you are.</p>
-    <p>If Apple's age signal reports an age under 13, links from the game to the web (for example to this page) and sharing photos open only after a parental gate. The legal texts can also be read in the app without internet.</p>
+    <p>If Apple's age signal or your answer in the game indicates an age under 13, links from the game to the web (for example to this page) and sharing photos open only after a parental gate. The legal texts can also be read in the app without internet.</p>
   </div>
 
   <div class="karte" id="kinder">
@@ -135,7 +135,7 @@
     <p><b>Data retention policy:</b> on the device: ad-frequency counters for at most 2 days; the age group until the app is deleted; the save until “New game” or until the app is deleted. At Google: only as long as necessary for the purposes above, under Google's retention periods. I delete emails from parents once the matter is resolved. Children's personal information is not retained indefinitely.</p>
     <p><b>Parents' rights:</b> parents can ask to review or delete the information collected about their child and can refuse further collection. How: email <a href="mailto:channoufi@outlook.de">channoufi@outlook.de</a>. Because I do not receive the identifier myself, I forward review and deletion requests to Google where possible. Any further collection stops immediately when the app is deleted from the device.</p>
     <p><b>No conditioning:</b> taking part in any activity in the game never depends on a child disclosing more information than is reasonably necessary for it. The game is fully playable without ad videos, Apple Health and iCloud.</p>
-    <p><b>Parental gate:</b> if Apple's age signal reports an age under 13, links to the web and sharing photos open only after a parental maths question, and Apple Health is not offered.</p>
+    <p><b>Parental gate:</b> if Apple's age signal or your answer in the game indicates an age under 13, links to the web and sharing photos open only after a parental maths question, and Apple Health is not offered.</p>
     <p><a href="datenschutz.html#coppa" lang="de" hreflang="de">Deutsche Fassung</a></p>
   </div>
 
@@ -179,9 +179,9 @@
 
   <div class="karte">
     <h2>Changes</h2>
-    <p>Before features change (e.g. advertising), this policy will be updated and, where required, your consent requested. The version in the app and on this page have the same content.</p>
+    <p>Before features change (e.g. advertising), this policy will be updated and, where required, your consent requested. The app contains a shorter version of this policy that can be read without internet.</p>
   </div>
-  <p class="stand">Last updated: 6 December 2026</p>
+  <p class="stand">Last updated: 7 December 2026</p>
 </div>
 
 </main>
