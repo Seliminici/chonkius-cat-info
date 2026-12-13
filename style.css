@@ -188,3 +188,16 @@ details p{margin:10px 0 4px}
 @media (max-width:880px){.buehne.mit-keyart .schwebe.a{width:72px;left:-4px;top:0}.buehne.mit-keyart .schwebe.b{width:60px;left:-2px;right:auto;bottom:4px}}
 .katzen.alien figcaption small{display:block;font:800 13px/1.25 var(--fb);color:var(--muted);margin-top:2px}
 .untertitel{text-align:center;font:400 22px/1.2 var(--fd);margin:34px 0 12px}
+
+/* Sprachumschalter mit fünf Sprachen (Dropdown ohne JavaScript) */
+.nav details.spr{position:relative;margin:0 0 0 6px;padding:0;border:0;border-radius:0;background:none}
+.nav details.spr>summary{list-style:none;cursor:pointer;background:var(--yellow);color:var(--ink);border:2px solid var(--ink);box-shadow:var(--hard-s);border-radius:999px;padding:9px 13px;font-weight:900;font-size:15px;display:inline-flex;gap:6px;align-items:center}
+.nav details.spr>summary::-webkit-details-marker{display:none}
+.nav details.spr>summary img{width:20px;height:20px}
+.nav details.spr>summary::after{content:"";border:solid var(--ink);border-width:0 2px 2px 0;padding:2.5px;transform:rotate(45deg);margin:-3px 0 0 2px}
+.nav details.spr[open]>summary::after{transform:rotate(-135deg);margin-top:3px}
+.nav details.spr ul{position:absolute;right:0;top:calc(100% + 10px);z-index:30;margin:0;padding:6px;list-style:none;min-width:170px;background:var(--paper);border:var(--line);border-radius:16px;box-shadow:var(--hard)}
+.nav details.spr li a{display:block;color:var(--ink);padding:10px 14px;border-radius:10px;font-size:16px}
+.nav details.spr li a:hover{background:var(--cream)}
+.nav details.spr li a[aria-current]{background:var(--yellow)}
+@media (max-width:420px){.nav details.spr{margin-left:2px}.nav details.spr>summary{padding:8px 9px;font-size:14px}}

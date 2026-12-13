@@ -1,6 +1,6 @@
 # Chonkius Cat · Webseite
 
-Öffentliche Webseite zum iPhone-Spiel Chonkius Cat (GitHub Pages): Startseite mit Bildern aus dem Spiel, Anleitung mit Hilfe/Kontakt und Hinweisen für Eltern, Impressum und Datenschutzerklärung – jeweils Deutsch und Englisch.
+Öffentliche Webseite zum iPhone-Spiel Chonkius Cat (GitHub Pages): Startseite mit Bildern aus dem Spiel, Anleitung mit Hilfe/Kontakt und Hinweisen für Eltern, Impressum und Datenschutzerklärung – Startseite und Anleitung zusätzlich auf Französisch, Italienisch und Spanisch (`index-fr/-it/-es.html`, `anleitung-fr/-it/-es.html`); die Rechtsseiten gibt es nur auf Deutsch und Englisch, die fr/it/es-Seiten verlinken dorthin (englische Fassung).
 
 - Reines HTML/CSS, kein Build-Schritt, kein JavaScript, keine externen Server (Schriften lokal, keine Cookies, kein Tracking).
 - Seiten: `index.html` / `index-en.html`, `anleitung.html` / `anleitung-en.html` (mit `#eltern` und `#hilfe`), `impressum.html` / `impressum-en.html`, `datenschutz.html` / `datenschutz-en.html`.
